@@ -1,12 +1,13 @@
 <p align="center">
 <picture>
   <source media="(max-width: 640px)" srcset="./images/atlas-compact.svg">
-  <img width="100%" src="./images/atlas.svg" alt="夏茵之梦 · Showcase · 城市漫游、夜游会与建筑设计">
+  <img width="100%" src="./images/atlas.svg" alt="夏茵之梦 · Showcase · 城市漫游、角色互动与建筑设计">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://478201622.github.io/showcase/"><strong>网页版作品集 ↗</strong></a> · <a href="#城市漫游">三城漫游</a> · <a href="#月读星轨">夜游会</a> · <a href="#建筑与工具">工具</a>
+  <a href="https://478201622.github.io/showcase/"><strong>打开网页版作品集 ↗</strong></a><br>
+  <a href="#城市漫游">四城漫游</a> · <a href="#月读星轨">夜游会</a> · <a href="#书页与来信">书页与来信</a> · <a href="#建筑与工具">工具</a>
 </p>
 
 ## 城市漫游
@@ -36,6 +37,14 @@
       <a href="https://478201622.github.io/glacier-harbour/"><strong>漫游 ↗</strong></a> · <a href="https://478201622.github.io/glacier-harbour/#film-72" title="观看霜窗舞曲">演出</a> · <a href="https://github.com/478201622/glacier-harbour">仓库</a>
     </td>
   </tr>
+  <tr>
+    <td width="38%"><a href="https://478201622.github.io/cloud-ridge-city/views/" title="浏览山城十二景"><img width="100%" src="./images/cloud-ridge-city.jpg" alt="山城十二景 · 七峰间的楼阁、云桥和双瀑"></a></td>
+    <td width="62%">
+      <strong>云脊栈城 · 行止之间</strong><br>
+      从南桥入谷，看红伞让过挑水人，再沿七峰云桥走到天池。<br><br>
+      <a href="https://478201622.github.io/cloud-ridge-city/"><strong>漫游 ↗</strong></a> · <a href="https://478201622.github.io/cloud-ridge-city/#72" title="九段相遇">相遇</a> · <a href="https://github.com/478201622/cloud-ridge-city">仓库</a>
+    </td>
+  </tr>
 </table>
 
 ## 月读星轨
@@ -52,6 +61,21 @@
 </table>
 
 非官方、非商业同人作品。月读空间原作代码归 redchenk 所有，见[原作许可](https://github.com/478201622/ruruka-live2d-stage/blob/main/moon-flight/LICENSE-roam.txt)。
+
+## 书页与来信
+
+<table>
+  <tr>
+    <td width="38%"><a href="https://478201622.github.io/claude-atelier/"><img width="100%" src="./images/claude-atelier.jpg" alt="Claude Atelier · 书页与来信"></a></td>
+    <td width="62%">
+      <strong>Claude Atelier</strong><br>
+      切到双手特写，逐帧看指尖翻书、拆信。提供 Blender 工程与 GLB 模型。<br><br>
+      <a href="https://478201622.github.io/claude-atelier/"><strong>演示 ↗</strong></a> · <a href="https://github.com/478201622/claude-atelier/releases/tag/v21" title="下载 Blender 工程与 GLB 模型">模型</a> · <a href="https://github.com/478201622/claude-atelier">仓库</a>
+    </td>
+  </tr>
+</table>
+
+角色原案 [ZipZipPipe](https://478201622.github.io/claude-atelier/#credit) · 三维改编、绑定与动作 [夏茵之梦](https://github.com/478201622/claude-atelier)。仅限非商业使用，三维改编贡献采用 [CC BY-NC-SA 4.0](https://github.com/478201622/claude-atelier/blob/main/LICENSE.md)。
 
 ## 建筑与工具
 
